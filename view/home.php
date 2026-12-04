@@ -6,7 +6,7 @@
                     class="rounded-circle border border-warning border-2 shadow mb-3"
                     style="height: 90px; width: 90px; object-fit: cover;">
                 <span class="badge bg-warning text-dark fs-6 mb-3 fw-bold px-3 py-2 rounded-pill shadow-sm d-block">
-                    <i class="fa-solid fa-mug-hot me-1"></i> Evidencia ED U3: Desarrollo de Back-end
+                    <i class="fa-solid fa-mug-hot me-1"></i> Evidencia ED U4: Desarrollo de Back-end
                 </span>
                 <h2 class="display-5 fw-bold mb-3 text-white">Cafetería Pléyades</h2>
                 <p class="lead mb-4 text-light">
@@ -56,7 +56,7 @@
                         </div>
                         <h3 class="h6 fw-bold mb-2">Carrera</h3>
                         <p class="text-muted small mb-0">
-                            Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)
+                            Ingeniería en Tecnologías de la Información e Innovación Digital (IID)
                         </p>
                     </div>
                 </div>
@@ -141,8 +141,7 @@
     <div class="container text-center">
         <h2 class="h3 fw-bold mb-2">Repositorio del proyecto</h2>
         <p class="text-muted mb-3">El código fuente completo está disponible en GitHub</p>
-        <a href="https://github.com/SPECTRUM00-prog/cafeteria" target="_blank"
-            class="btn btn-cafe fw-bold px-4">
+        <a href="https://github.com/SPECTRUM00-prog/cafeteria" target="_blank" class="btn btn-cafe fw-bold px-4">
             <i class="fa-brands fa-github me-2"></i>github.com/SPECTRUM00-prog/cafeteria
         </a>
     </div>
