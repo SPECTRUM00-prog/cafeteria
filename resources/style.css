@@ -1,0 +1,103 @@
+:root {
+  --cafe-brown: #4b2e2b;
+  --cafe-dark: #2b1917;
+  --cafe-gold: #ffc107;
+  --cafe-cream: #f5efe6;
+}
+
+body {
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.bg-cafe {
+  background-color: var(--cafe-brown) !important;
+}
+
+.text-cafe {
+  color: var(--cafe-brown) !important;
+}
+
+.btn-cafe {
+  background-color: var(--cafe-brown);
+  border-color: var(--cafe-brown);
+  color: #ffffff;
+}
+
+.btn-cafe:hover {
+  background-color: var(--cafe-dark);
+  border-color: var(--cafe-dark);
+  color: #ffffff;
+}
+
+.btn-outline-cafe {
+  color: var(--cafe-brown);
+  border-color: var(--cafe-brown);
+}
+
+.btn-outline-cafe:hover {
+  background-color: var(--cafe-brown);
+  border-color: var(--cafe-brown);
+  color: #ffffff;
+}
+
+.navbar-nav .nav-link {
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--cafe-gold) !important;
+}
+
+.hover-light:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.hover-warning:hover {
+  color: var(--cafe-gold) !important;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, var(--cafe-brown) 0%, #1a0f0d 100%);
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  pointer-events: none;
+}
+
+.hover-lift {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.hover-primary:hover {
+  color: var(--cafe-brown) !important;
+}
+
+h2 {
+  color: #2b1917;
+}
