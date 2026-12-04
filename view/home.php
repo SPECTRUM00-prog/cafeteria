@@ -107,7 +107,7 @@
                             style="width: 60px; height: 60px;">
                             <i class="fa-solid fa-user fs-4"></i>
                         </div>
-                        <h3 class="h5 fw-bold mb-0">Ricardo</h3>
+                        <h3 class="h5 fw-bold mb-0">Ricardo Emiliano Barrera Perez</h3>
                     </div>
                 </div>
             </div>
@@ -118,7 +118,7 @@
                             style="width: 60px; height: 60px;">
                             <i class="fa-solid fa-user fs-4"></i>
                         </div>
-                        <h3 class="h5 fw-bold mb-0">Diego</h3>
+                        <h3 class="h5 fw-bold mb-0">Diego Armando Galindo Escalante</h3>
                     </div>
                 </div>
             </div>
@@ -129,7 +129,7 @@
                             style="width: 60px; height: 60px;">
                             <i class="fa-solid fa-user fs-4"></i>
                         </div>
-                        <h3 class="h5 fw-bold mb-0">Oscar</h3>
+                        <h3 class="h5 fw-bold mb-0">Oscar Enrique Tapia Ortiz</h3>
                     </div>
                 </div>
             </div>
