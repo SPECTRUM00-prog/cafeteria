@@ -11,24 +11,24 @@
         <nav aria-label="Accesos de sesión">
             <ul class="nav">
                 <?php if (empty($_SESSION)) { ?>
-                <li class="nav-item">
-                    <a href="<?= $base ?>/user/login" class="nav-link text-white-50 px-2 hover-light">
-                        <i class="fa-solid fa-user me-1"></i> Iniciar Sesión
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a href="<?= $base ?>/user/login" class="nav-link text-white-50 px-2 hover-light">
+                            <i class="fa-solid fa-user me-1"></i> Iniciar Sesión
+                        </a>
+                    </li>
                 <?php } else {
                     $username = $_SESSION["userName"];
                 ?>
-                <li class="nav-item">
-                    <a href="#" class="nav-link text-white-50 px-2 hover-light">
-                        <i class="fa-solid fa-user me-1"></i> <?= $username ?>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="<?= $base ?>/user/logout" class="nav-link text-white-50 px-2 hover-light">
-                        <i class="fa-solid fa-right-from-bracket me-1"></i> Cerrar Sesión
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white-50 px-2 hover-light">
+                            <i class="fa-solid fa-user me-1"></i> <?= $username ?>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="<?= $base ?>/user/logout" class="nav-link text-white-50 px-2 hover-light">
+                            <i class="fa-solid fa-right-from-bracket me-1"></i> Cerrar Sesión
+                        </a>
+                    </li>
                 <?php } ?>
                 <li class="nav-item">
                     <a href="<?= $base ?>/user/login" class="btn btn-sm btn-outline-warning ms-2">

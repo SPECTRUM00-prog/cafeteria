@@ -14,19 +14,19 @@
                             class="fa-solid fa-house me-1"></i> Inicio</a></li>
                 <?php
                 if (isset($_SESSION["login"])) { ?>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/producto/main"><i
-                            class="fa-solid fa-mug-hot me-1"></i> Menú</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/categoria/main"><i
-                            class="fa-solid fa-tags me-1"></i> Categorías</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/empleado/main"><i
-                            class="fa-solid fa-user-tie me-1"></i> Empleados</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/mesa/main"><i
-                            class="fa-solid fa-chair me-1"></i> Mesas</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/pedido/main"><i
-                            class="fa-solid fa-receipt me-1"></i> Pedidos</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/user/main"><i
-                            class="fa-solid fa-user me-1"></i> Usuarios</a></li><?php
-                } ?>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/producto/main"><i
+                                class="fa-solid fa-mug-hot me-1"></i> Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/categoria/main"><i
+                                class="fa-solid fa-tags me-1"></i> Categorías</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/empleado/main"><i
+                                class="fa-solid fa-user-tie me-1"></i> Empleados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/mesa/main"><i
+                                class="fa-solid fa-chair me-1"></i> Mesas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/pedido/main"><i
+                                class="fa-solid fa-receipt me-1"></i> Pedidos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/user/main"><i
+                                class="fa-solid fa-user me-1"></i> Usuarios</a></li><?php
+                                                                                } ?>
             </ul>
         </div>
     </div>

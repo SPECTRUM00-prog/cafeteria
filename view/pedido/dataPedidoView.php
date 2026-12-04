@@ -8,58 +8,58 @@
                 <?php
                 foreach ($errors as $error) { ?>
             <h5 style="color: #F54927;"><?= $error ?></h5>
-            <?php
+        <?php
                 } ?>
-            </p>
+        </p>
 
-            <form method="post" action="./new">
-                <div class="row justify-content-center mt-3">
-                    <div class="col-md-6">
-                        <input type="hidden" id="id" name="id" class="form-control" placeholder=""
-                            value="<?= $objPedido->getId() ?>" required>
-                        <input type="text" id="cliente" name="cliente" class="form-control"
-                            placeholder="Proporciona el nombre del cliente" value="<?= $objPedido->getCliente() ?>"
-                            required>
-                    </div>
+        <form method="post" action="./new">
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-6">
+                    <input type="hidden" id="id" name="id" class="form-control" placeholder=""
+                        value="<?= $objPedido->getId() ?>" required>
+                    <input type="text" id="cliente" name="cliente" class="form-control"
+                        placeholder="Proporciona el nombre del cliente" value="<?= $objPedido->getCliente() ?>"
+                        required>
                 </div>
-                <div class="row justify-content-center mt-3">
-                    <div class="col-md-6">
-                        <select id="producto" name="producto" class="form-select" required>
-                            <option value="">Selecciona el producto</option>
-                            <?php
-                            foreach ($listProducto as $producto) { ?>
+            </div>
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-6">
+                    <select id="producto" name="producto" class="form-select" required>
+                        <option value="">Selecciona el producto</option>
+                        <?php
+                        foreach ($listProducto as $producto) { ?>
                             <option value="<?= $producto->getName() ?>"
                                 <?= $objPedido->getProducto() === $producto->getName() ? "selected" : "" ?>>
                                 <?= $producto->getName() ?></option>
-                            <?php
-                            } ?>
-                        </select>
-                    </div>
+                        <?php
+                        } ?>
+                    </select>
                 </div>
-                <div class="row justify-content-center mt-3">
-                    <div class="col-md-6">
-                        <input type="number" id="cantidad" name="cantidad" class="form-control" min="1"
-                            placeholder="Proporciona la cantidad" value="<?= $objPedido->getCantidad() ?>" required>
-                    </div>
+            </div>
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-6">
+                    <input type="number" id="cantidad" name="cantidad" class="form-control" min="1"
+                        placeholder="Proporciona la cantidad" value="<?= $objPedido->getCantidad() ?>" required>
                 </div>
-                <div class="row justify-content-center mt-3">
-                    <div class="col-md-6">
-                        <input type="text" id="estado" name="estado" class="form-control"
-                            placeholder="Proporciona el estado (ej. Pendiente)" value="<?= $objPedido->getEstado() ?>"
-                            required>
-                    </div>
+            </div>
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-6">
+                    <input type="text" id="estado" name="estado" class="form-control"
+                        placeholder="Proporciona el estado (ej. Pendiente)" value="<?= $objPedido->getEstado() ?>"
+                        required>
                 </div>
-                <div class="row justify-content-center mt-3">
-                    <div class="col-md-2">
-                        <input type="submit" class="btn btn-outline-primary" value="Guardar">
-                    </div>
-                    <div class="col-md-2">
-                        <a href="./main">
-                            <input type="button" class="btn btn-outline-secondary" value="Cancelar">
-                        </a>
-                    </div>
+            </div>
+            <div class="row justify-content-center mt-3">
+                <div class="col-md-2">
+                    <input type="submit" class="btn btn-outline-primary" value="Guardar">
                 </div>
-            </form>
+                <div class="col-md-2">
+                    <a href="./main">
+                        <input type="button" class="btn btn-outline-secondary" value="Cancelar">
+                    </a>
+                </div>
+            </div>
+        </form>
         </div>
     </div>
 </section>
